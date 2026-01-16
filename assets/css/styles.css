@@ -3,6 +3,18 @@
     padding: 0;
     box-sizing: border-box;
 }
+@font-face{
+    font-family: 'Poppins';
+    src: url('../fonts/Poppins-Bold.ttf');
+}
+@font-face{
+    font-family: 'Lato';
+    src: url('../fonts/Lato-Regular.ttf');
+}
+body{
+    min-height: 100vh;
+    background-color: #F2F5F9;
+}
 .author-info {
         font-size: 14px;
         text-align: center;
@@ -14,4 +26,25 @@
         color: rgb(55, 65, 81);
         text-decoration: underline;
       }
-
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.card-container{
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    max-width: 410px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 6px 12px 0px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+.card-container:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
