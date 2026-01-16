@@ -14,7 +14,10 @@
 body{
     min-height: 100vh;
     background-color: #F2F5F9;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
 }
+
 .author-info {
         font-size: 14px;
         text-align: center;
@@ -26,6 +29,8 @@ body{
         color: rgb(55, 65, 81);
         text-decoration: underline;
       }
+
+/* Card Styles */      
 main{
     display: flex;
     justify-content: center;
@@ -38,13 +43,74 @@ main{
     box-sizing: border-box;
     max-width: 410px;
     width: 100%;
-    padding: 20px;
     border-radius: 16px;
     background-color: #FFFFFF;
-    box-shadow: 0px 6px 12px 0px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 10px 15px 0px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease-in-out;
 }
 .card-container:hover{
     cursor: pointer;
-    transform: scale(1.1);
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 15px 0px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-container{
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-radius: 16px;
+}
+.card-hero{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+.card-overlay{
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    z-index: 1;
+}
+
+/* Card Description */
+.card-description{
+    padding: 30px;
+}
+.card-title{
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.card-text{
+    font-family: 'Lato',sans-serif;
+    font-size: 1rem;
+    color: #7E7E7E;
+    margin-bottom: 20px;
+}
+/* Card Author */
+.card-author{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+hr{
+    border: none;
+    border-top: 1px solid #E2E2E2;
+    margin: 16px 0 16px 0;
+}
+.card-author-avatar{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+.card-author-name{
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+}
+.card-author-job{
+    font-family: 'Lato',sans-serif;
+    font-size: 0.9rem;
+    color: #7E7E7E;
 }
